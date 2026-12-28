@@ -1,6 +1,6 @@
 const path = require('path');
 const fs = require('fs');
-const CAS_VERSION = '4.8.3';
+const CAS_VERSION = '4.9.0';
 const CAS_ANDROID_FIX = '';
 
 const PLUGIN_ID = 'cordova-plugin-casai';

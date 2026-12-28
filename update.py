@@ -3,8 +3,8 @@ import shutil
 import subprocess
 from pathlib import Path
 
-_PLUGIN_VERSION = "4.8.4"
-_CAS_VERSION = "4.8.3"
+_PLUGIN_VERSION = "4.9.0"
+_CAS_VERSION = "4.9.0"
 
 # Plugin publishing flow (from the project root):
 # $ python3 update.py
